@@ -45,7 +45,7 @@ public void onCharacteristicChanged(BluetoothGatt gatt, BluetoothGattCharacteris
 
 ## Links
 
-- [Bluetooth GATTCharacteristici reference](https://www.bluetooth.com/xml-viewer/?src=https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.heart_rate_measurement.xml)
+- [Bluetooth GATTCharacteristic reference](https://www.bluetooth.com/xml-viewer/?src=https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.heart_rate_measurement.xml)
 
 - [Bluetooth reference](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.heart_rate_measurement.xml)
 
