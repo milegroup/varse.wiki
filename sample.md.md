@@ -45,8 +45,9 @@ public void onCharacteristicChanged(BluetoothGatt gatt, BluetoothGattCharacteris
 
 ## Links
 
+- [Bluetooth GATTCharacteristici reference](https://www.bluetooth.com/xml-viewer/?src=https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.heart_rate_measurement.xml)
+
 - [Bluetooth reference](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.heart_rate_measurement.xml)
 
 - [Bluetooth reference for Arduino](https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/custom-hrm)
 
-- [Polar programming explanation and reference](https://developer.polar.com/wiki/H6,_H7,_H10_and_OH1_Heart_rate_sensors)
