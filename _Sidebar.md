@@ -1,2 +1,3 @@
 [[Home]]
+- [[Privacy Policy]]
 - [[Implementation]]
