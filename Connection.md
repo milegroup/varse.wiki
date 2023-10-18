@@ -1,5 +1,3 @@
-# Connection
-
 ## Introduction
 
 VARSE is an Android app using Bluetooth and therefore connects to devices using the Bluetooth library provided by Google API's.
