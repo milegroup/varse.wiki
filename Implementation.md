@@ -6,12 +6,12 @@
 
 **Contents**
 
-- [General info](info.md)
+- [General info](info)
 
-- [Static Class Diagrams](classes.md)
+- [Static Class Diagrams](classes)
 
-- [Storage](storage.md)
+- [Storage](storage)
 
-- [Devices](devices.md)
+- [Devices](devices)
 
-- [Listener example](sample.md)
+- [Listener example](sample)
