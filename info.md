@@ -1,4 +1,4 @@
-# General info
+## Introduction
 
 This app is dedicated to record heart beats and show graphs that allow to deduce the reactions against pictures and videos.
 
