@@ -11,6 +11,7 @@ Known issues with HR devices.
 | Polar H7                        |       √     |        √       |
 | Polar H10                       |       √     |        √       |
 | Polar H10+                      |       √     |        √       |
+| eCorSense                       |       √     |        √       |
 | Rhythm 24                       |       √     |        X       |
 | Garmin Instinct                 |       √     |        X       |
 
