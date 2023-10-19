@@ -1,4 +1,6 @@
 [[Home]]
-- [[Privacy Policy]]
+- [[General info|info]]
 - [[Implementation]]
 - [[Connection]]
+***
+- [[Privacy Policy]]
