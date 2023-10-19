@@ -1,6 +1,6 @@
 ## Introduction
 
-VARSE is an Android app making use of Bluetooth in order to connect to health devices using the Bluetooth library provided by the Google API's.
+VARSE is an Android app making use of Bluetooth in order to connect to health devices using the Bluetooth library provided by the Google API's. From version 1.8.5 on, it only offers connections to BLE devices (*Bluetooth Low Energy*). The main objective of VARSE is to be able to measure heart rate variability, and for that it takes into account [[bpm (beats per minute) and rr (time distance between beats)|Info]].
 
 In versions up until 1.8.4, this was achieved using the Scan API, which unfortunately meant that the app had to ask for the BACKGROUND_SCAN, COARSE_LOCATION, and FINE_LOCATION permissions.
 
@@ -10,15 +10,15 @@ In versions up until 1.8.4, this was achieved using the Scan API, which unfortun
 
 - FINE_LOCATION: scanning for devices means that you can infer the location of your device.
 
-These permissions cannot be asked anymore (unless you justify it very well), and in API 28 the **CompanionDeviceManager** class was made available for developers. This class does all the heavy lifting of scanning for devices, so you don't have to ask for any permission.
+These permissions cannot be asked anymore (unless you justify it very well and even so...), and in API 28 the **CompanionDeviceManager** class was made available for developers. This class does all the heavy lifting of scanning for devices, so you don't have to ask for any permission.
 
 ## CompanionDeviceManager issues
 
-The problem with this class is that it is not apparently able to scan for LE devices and filter by service at the same time. Unfortunately, **StackOverflow** nor the Google's own *bug center* offer any solution.
+The problem with this class is that it is not apparently able to scan for BLE devices and filter by service at the same time. Unfortunately, **StackOverflow** nor the Google's own *bug center* offer any solution.
 
 ## Scanning behaviour
 
-This means that VARSE will not attempt to tell **CompanionDeviceManager** to filter by service. Thus, the app will offer connections to any Bluetooth LE device in range. VARSE will show later whether it can connect to the device or not. The following sections describe what happens when the user selects *Test HR device* in the *Perform experiment* activity after choosing an LE device.
+This means that VARSE will not attempt to tell **CompanionDeviceManager** to filter by service. Thus, the app will offer connections to any **Bluetooth LE** device in range. VARSE will show later whether it can connect to the device or not. The following sections describe what happens when the user selects *Test HR device* in the *Perform experiment* activity after choosing an LE device.
 
 ### Showing that VARSE cannot connect to the device
 
