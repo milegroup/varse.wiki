@@ -6,8 +6,6 @@
 
 **Contents**
 
-- [General info](info)
-
 - [Static Class Diagrams](classes)
 
 - [Storage](storage)
